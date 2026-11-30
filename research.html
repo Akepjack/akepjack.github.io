@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Research visualizations by Alessandro Piergallini: explainable AI and time series forecasting.">
+  <title>Research Gallery | Alessandro Piergallini</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+  <script src="language.js" defer></script>
+  <style>
+      .gallery {
+          display: grid;
+          grid-template-columns: minmax(0, 1fr);
+          gap: 28px;
+      }
+
+      .gallery .card {
+          min-width: 0;
+      }
+
+      .gallery figure {
+          margin: 20px 0 0;
+          max-width: 100%;
+          overflow: hidden;
+      }
+
+      .gallery figure img,
+      .gallery figure video {
+          display: block;
+          width: 100%;
+          max-width: 100%;
+          height: auto;
+          box-sizing: border-box;
+          object-fit: contain;
+          border: 1px solid var(--line);
+          border-radius: 10px;
+          background: white;
+      }
+
+      .gallery figcaption {
+          color: var(--muted);
+          font-size: .85rem;
+          margin-top: 12px;
+      }
+
+      .gallery .textlink {
+          display: inline-block;
+          margin-top: 12px;
+      }
+
+      .gallery-title {
+          font-size: clamp(1.45rem, 3vw, 2rem);
+          letter-spacing: -.035em;
+      }
+  </style>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="header">
+    <nav class="nav wrap" aria-label="Main navigation">
+      <a href="index.html" class="brand"><span>AP</span><span class="brand-name">Alessandro Piergallini</span></a>
+      <button id="menu" class="menu" aria-expanded="false" aria-controls="navlinks">Menu</button>
+      <div id="navlinks" class="navlinks">
+        <a href="index.html">Home</a><a href="index.html#projects">Projects</a><a href="research.html" aria-current="page">Research Gallery</a>
+      </div>
+      <button id="theme" class="theme" aria-label="Switch color theme">☾</button>
+    </nav>
+  </header>
+  <main id="main">
+    <section class="hero">
+      <div class="wrap">
+        <p class="eyebrow hero-label"><span class="dot"></span> Research in motion</p>
+        <h1>Research Gallery<span class="accent">.</span></h1>
+        <p class="hero-role">Explainable AI / Temporal Models / Scientific Visualization</p>
+        <p class="hero-copy">A collection of visual experiments exploring how machine learning models behave when forecasting time series.</p>
+      </div>
+    </section>
+    <section class="section wrap">
+      <div class="section-head"><p class="eyebrow">01 / Selected experiments</p><h2>Inside the model.</h2><p>Visual explorations of temporal attention, predictive behavior and changing data dynamics.</p></div>
+      <div class="gallery">
+        <!-- Duplicate this article to add another experiment. -->
+        <article class="card">
+          <span class="date">2026 · Research experiment</span>
+          <h3 class="gallery-title">Temporal attention under concept drift</h3>
+          <p>How does a trained Temporal Fusion Transformer behave as a moving input window approaches and crosses a structural change? This visualization tracks the four attention heads, their mean and sequential median forecasts while the model parameters remain frozen.</p>
+          <div class="tags"><span>Temporal Fusion Transformer</span><span>Explainable AI</span><span>Concept Drift</span><span>Prequential Forecasting</span></div>
+          <figure>
+            <video autoplay loop muted playsinline poster="assets/plots/animation_rolling_strong_linear_v0.gif">
+              <source src="assets/plots/animation_rolling_strong_linear_v0.mp4" type="video/mp4">
+              <source src="assets/plots/animation_rolling_strong_linear_v0.webm" type="video/webm">
+              Your browser does not support the video tag.
+          </figure>
+          <a class="textlink" href="assets/plots/animation_rolling_strong_linear_v0.mp4" target="_blank" rel="noopener noreferrer">Open visualization at full size ↗</a>
+        </article>
+      </div>
+    </section>
+  </main>
+  <footer class="footer"><div class="wrap"><span>© <span id="year"></span> Alessandro Piergallini</span><a href="index.html">Back to homepage</a></div></footer>
+</body>
+</html>

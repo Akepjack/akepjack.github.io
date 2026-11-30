@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Alessandro Piergallini — PhD researcher in explainable AI, time series forecasting and financial machine learning at the University of Pavia.">
+  <meta name="theme-color" content="#101c2d">
+  <title>Alessandro Piergallini | Research & Portfolio</title>
+  <link rel="icon" href="assets/profile.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <style>
+    /* Five-column academic metrics, scoped to this page. */
+    .wrap.stats.stats-five {
+      grid-template-columns: repeat(5, minmax(0, 1fr));
+    }
+    .stats.stats-five > div {
+      min-width: 0;
+      border: 0;
+      border-right: 1px solid var(--line);
+    }
+    .stats.stats-five > div:last-child {
+      border-right: 0;
+    }
+    .wrap.metrics-source {
+      margin-top: 10px;
+      text-align: right;
+      font-size: .75rem;
+      color: var(--muted);
+    }
+    @media (max-width: 900px) {
+      .wrap.stats.stats-five {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        padding: 0;
+      }
+      .stats.stats-five > div {
+        padding: 14px 20px;
+        border: 0;
+        border-bottom: 1px solid var(--line);
+      }
+      .stats.stats-five > div:nth-child(odd):not(:last-child) {
+        border-right: 1px solid var(--line);
+      }
+      .stats.stats-five > div:last-child {
+        grid-column: 1 / -1;
+        border: 0;
+      }
+    }
+    @media (max-width: 480px) {
+      .wrap.metrics-source {
+        text-align: center;
+      }
+    }
+  </style>
+  <script src="script.js" defer></script>
+  <script src="language.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="header">
+    <nav class="nav wrap" aria-label="Main navigation">
+      <a href="#home" class="brand"><span>AP</span><span class="brand-name">Alessandro Piergallini</span></a>
+      <button id="menu" class="menu" aria-expanded="false" aria-controls="navlinks">Menu</button>
+      <div id="navlinks" class="navlinks">
+        <a href="#research">Research</a><a href="research.html">Animation Gallery</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#publications">Publications</a><a href="#skills">Skills</a><a href="#contact">Contact</a>
+      </div>
+      <button id="theme" class="theme" aria-label="Switch color theme" title="Switch color theme">☾</button>
+    </nav>
+  </header>
+  <main id="main">
+    <section class="hero" id="home">
+      <div class="wrap hero-grid">
+        <div>
+          <p class="eyebrow hero-label"><span class="dot"></span> PhD researcher · University of Pavia</p>
+          <h1>Alessandro<br>Piergallini<span class="accent">.</span></h1>
+          <p class="hero-role">Explainable AI <span> / </span> Time Series <span> / </span> Financial ML</p>
+          <p class="hero-copy">I explore how machine learning can make complex financial and economic dynamics more understandable, combining econometrics, probabilistic forecasting and interpretable deep learning.</p>
+          <div class="actions"><a class="button primary" href="#publications">Explore my research <span aria-hidden="true">↗</span></a><a class="button secondary" href="https://github.com/Akepjack" target="_blank" rel="noopener noreferrer">GitHub profile </a></div>
+          <div class="social"><a href="https://www.linkedin.com/in/alessandro-piergallini-12035b2a4/" target="_blank" rel="noopener noreferrer">LinkedIn </a><a href="https://orcid.org/0009-0000-6301-4192" target="_blank" rel="noopener noreferrer">ORCID </a> <a href="https://www.researchgate.net/profile/Alessandro-Piergallini-2?ev=hdr_xprf" target="_blank" rel="noopener noreferrer">ResearchGate </a> <a href="mailto:alessandro.piergallini01@universitadipavia.it">Email </a></div>
+        </div>
+        <div class="portrait-area">
+          <div class="portrait-frame">
+            <!-- To use your own picture, add assets/profile.jpg and change the src below. -->
+            <img src="assets/profile.jpg" alt="Alessandro Piergallini" width="420" height="420" class="portrait">
+            <div class="portrait-caption"><span>RESEARCH PROFILE</span><strong>AI × Econometrics</strong></div>
+          </div>
+          <span class="portrait-note">Pavia, Italy · Academic &amp; technical portfolio</span>
+        </div>
+      </div>
+    </section>
+    <div class="wrap stats stats-five" aria-label="Profile overview">
+
+        <div>
+            <strong>PhD</strong>
+            <span>Computer Science &amp; Engineering</span>
+        </div>
+
+        <div>
+            <strong>9</strong>
+            <span>Publications</span>
+        </div>
+
+        <div>
+            <strong>94</strong>
+            <span>Citations</span>
+        </div>
+
+        <div>
+            <strong>2</strong>
+            <span>h-index</span>
+        </div>
+
+        <div>
+            <strong>IT / BE</strong>
+            <span>Research experience</span>
+        </div>
+
+    </div>
+
+    <p class="wrap metrics-source">
+        Source: ResearchGate · November 2026
+    </p>
+    <section id="research" class="section wrap">
+      <div class="section-head"><p class="eyebrow">01 / Research</p><h2>Making AI more interpretable.</h2><p>My research lies at the intersection of machine learning, time series econometrics and explainable artificial intelligence, with particular interest in financial applications.</p></div>
+      <div class="cards three">
+        <article class="card"><span class="card-icon">01</span><h3>Explainable AI</h3><p>SAFE machine learning, model validation, feature importance and interpretable methods for sequential data.</p><div class="tags"><span>XAI</span><span>SAFE</span><span>SHAP</span></div></article>
+        <article class="card"><span class="card-icon">02</span><h3>Time series forecasting</h3><p>Temporal Fusion Transformers, recurrent neural networks, probabilistic forecasting and adaptation to concept drift.</p><div class="tags"><span>TFT</span><span>RNN</span><span>Conformal methods</span></div></article>
+        <article class="card"><span class="card-icon">03</span><h3>Financial machine learning</h3><p>Financial time series, cryptocurrency markets, interpretable model selection and multi-agent decision-making.</p><div class="tags"><span>FinTech</span><span>Econometrics</span><span>Agentic AI</span></div></article>
+      </div>
+    </section>
+    <section class="section tinted" id="experience"><div class="wrap">
+      <div class="section-head"><p class="eyebrow">02 / Academic journey</p><h2>Experience &amp; education</h2></div>
+      <div class="two-column">
+        <div><h3 class="subhead">Research &amp; professional experience</h3><div class="timeline">
+          <article><span class="date">Oct 2026 — Dec 2026</span><h3>Visiting PhD Researcher</h3><p class="institution">UCLouvain · LIDAM/LFIN, Belgium</p><p>Online adaptive Temporal Fusion Transformers under concept drift and conformal change-point detection. Host: Prof. Frédéric Vrins.</p></article>
+          <article><span class="date">May 2024 — Oct 2024</span><h3>Research Fellow</h3><p class="institution">Università Politecnica delle Marche</p><p>Interpretable machine learning for financial applications and business intelligence.</p></article>
+          <article><span class="date">Apr 2021 — Jun 2021</span><h3>Trainee Accountant</h3><p class="institution">Studio Crescenzi Vincenzo · Italy</p></article>
+        </div></div>
+        <div><h3 class="subhead">Education</h3><div class="timeline">
+          <article><span class="date">Oct 2024 — Present</span><h3>PhD in Electronics, Computer Science and Electrical Engineering</h3><p class="institution">University of Pavia</p><p>Research: Explainable AI (SAFE) for time series models. Supervisor: Prof. Paolo Giudici.</p></article>
+          <article><span class="date">Sep 2021 — Feb 2024</span><h3>MSc in Data Science for Economics and Business</h3><p class="institution">Università Politecnica delle Marche</p><p>Final grade: 110/110 cum laude.</p></article>
+          <article><span class="date">Sep 2018 — Oct 2021</span><h3>BSc in Business Economics</h3><p class="institution">Università Politecnica delle Marche</p><p>Final grade: 109/110.</p></article>
+        </div></div>
+      </div>
+    </div></section>
+    <section class="section wrap" id="projects">
+      <div class="section-head"><p class="eyebrow">03 / Selected work</p><h2>From research to code.</h2><p>Reproducible implementations and applications of machine learning for financial time series.</p></div>
+      <div class="cards three">
+        <article class="card project"><div class="project-art art-tft" aria-hidden="true"><svg viewBox="0 0 320 125"><path d="M0 100H320M0 65H320M0 30H320" stroke="currentColor" opacity=".16"/><path d="M0 97 23 86 45 92 67 51 89 66 111 40 133 56 155 28 177 48 199 37 220 67 242 30 264 41 286 18 320 23" fill="none" stroke="currentColor" stroke-width="3"/><path d="M199 37 220 48 242 35 264 25 286 30 320 12 320 70 286 65 264 67 242 79 220 88Z" fill="currentColor" opacity=".18"/><path d="M199 37 220 67 242 56 264 46 286 45 320 41" fill="none" stroke="currentColor" stroke-dasharray="5 5"/></svg><span>01 / FORECASTING</span></div><div class="project-body"><div class="date">2026</div><h3>Temporal Fusion Transformer Tutorial</h3><p>Modular PyTorch implementation with a full financial data pipeline, reproducibility controls and an extensible forecasting framework.</p><div class="tags"><span>Python</span><span>PyTorch</span><span>PyTorch Forecasting</span></div><a class="textlink" href="https://github.com/Akepjack/TFT-Tutorial-code-and-application" target="_blank" rel="noopener noreferrer">View repository </a></div></article>
+        <article class="card project"><div class="project-art art-agent" aria-hidden="true"><svg viewBox="0 0 320 125"><g fill="none" stroke="currentColor" stroke-width="2"><path d="M160 63 70 25M160 63 250 25M160 63 70 102M160 63 250 102"/><circle cx="160" cy="63" r="23"/><rect x="45" y="12" width="50" height="26" rx="7"/><rect x="225" y="12" width="50" height="26" rx="7"/><rect x="45" y="89" width="50" height="26" rx="7"/><rect x="225" y="89" width="50" height="26" rx="7"/></g><circle cx="160" cy="63" r="8" fill="currentColor"/></svg><span>02 / AGENTIC AI</span></div><div class="project-body"><div class="date">2025</div><h3>SAFE AI Agentic System</h3><p>Multi-agent financial decision-making system integrating preprocessing, model training and SAFE evaluation for accuracy, robustness and explainability.</p><div class="tags"><span>Multi-agent systems</span><span>XAI</span></div><a class="textlink" href="https://link.springer.com/chapter/10.1007/978-3-032-15632-7_3" target="_blank" rel="noopener noreferrer">Read publication </a></div></article>
+        <article class="card project"><div class="project-art art-rnn" aria-hidden="true"><svg viewBox="0 0 320 125"><g stroke="currentColor" fill="none" stroke-width="2"><path d="M25 70H295M50 70V30M100 70V30M150 70V30M200 70V30M250 70V30"/><path d="M50 30C65 5 85 5 100 30M100 30C115 5 135 5 150 30M150 30C165 5 185 5 200 30M200 30C215 5 235 5 250 30"/></g><g fill="currentColor"><circle cx="50" cy="70" r="9"/><circle cx="100" cy="70" r="9"/><circle cx="150" cy="70" r="9"/><circle cx="200" cy="70" r="9"/><circle cx="250" cy="70" r="9"/></g><g fill="currentColor" opacity=".45"><rect x="40" y="93" width="20" height="17"/><rect x="90" y="88" width="20" height="22"/><rect x="140" y="79" width="20" height="31"/><rect x="190" y="96" width="20" height="14"/><rect x="240" y="86" width="20" height="24"/></g></svg><span>03 / EXPLAINABILITY</span></div><div class="project-body"><div class="date">2025</div><h3>Explainable RNNs for Financial Time Series</h3><p>Comparison of NNAR, LSTM and GRU architectures for Bitcoin forecasting, using ShapleyLorenz values to study feature importance.</p><div class="tags"><span>TensorFlow</span><span>RNN</span><span>SHAP</span></div><span class="muted">Research project</span></div></article>
+      </div>
+    </section>
+    <section class="section tinted" id="publications"><div class="wrap">
+      <div class="section-head"><p class="eyebrow">04 / Scientific output</p><h2>Publications</h2><p>Journal articles and conference proceedings. <a href="https://orcid.org/0009-0000-6301-4192" target="_blank" rel="noopener noreferrer">View ORCID </a></p></div>
+      <div class="pub-filters" aria-label="Filter publications"><button class="filter active" data-filter="all" aria-pressed="true">All publications</button><button class="filter" data-filter="journal" aria-pressed="false">Journal</button><button class="filter" data-filter="conference" aria-pressed="false">Conference</button></div>
+      <div class="pub-list">
+        <article class="pub" data-type="journal"><div class="pub-year">2026<span>Journal</span></div><div><h3><a href="https://doi.org/10.3389/frai.2026.1871825" target="_blank" rel="noopener noreferrer">Building crypto portfolios with agentic AI </a></h3><p>Castelli, A., Giudici, P., <b>Piergallini, A.</b></p><cite>Frontiers in Artificial Intelligence</cite></div></article>
+        <article class="pub" data-type="journal"><div class="pub-year">2024<span>Journal</span></div><div><h3><a href="https://www.sciencedirect.com/science/article/pii/S037843712400685X?via%3Dihub" target="_blank" rel="noopener noreferrer">Explainable Artificial Intelligence Methods for Financial Time Series </a></h3><p>Giudici, P., <b>Piergallini, A.</b>, et al.</p><cite>Physica A: Statistical Mechanics and its Applications</cite></div></article>
+        <article class="pub" data-type="conference"><div class="pub-year">2026<span>Conference</span></div><div><h3><a href="https://doi.org/10.1007/978-3-032-32009-4_22" target="_blank" rel="noopener noreferrer">SAFE Models in Finance </a></h3><p>Giudici, P., Petukhina, A., <b>Piergallini, A.</b></p><cite>Navigating Complexity (IFCS 2026), pp. 178–183, Springer</cite></div></article>
+        <article class="pub" data-type="conference"><div class="pub-year">2026<span>Conference</span></div><div><h3>SAFE Machine Learning for Financial Time Series</h3><p>Giudici, P., <b>Piergallini, A.</b>, Petukhina, A.</p><cite>XAI 2026, Fortaleza, Brazil · Accepted; proceedings forthcoming </cite></div></article>
+        <article class="pub" data-type="conference"><div class="pub-year">2025<span>Conference</span></div><div><h3><a href="https://link.springer.com/chapter/10.1007/978-3-032-15632-7_3" target="_blank" rel="noopener noreferrer">SAFE AI Agentic System </a></h3><p>Babaei, G., Giudici, P., <b>Piergallini, A.</b>, Zieni, R.</p><cite>Computational Intelligence, IJCCI 2025, Springer</cite> · <a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5336717" target="_blank" rel="noopener noreferrer">Preprint </a></div></article>
+        <article class="pub" data-type="conference"><div class="pub-year">2025<span>Conference</span></div><div><h3><a href="https://link.springer.com/chapter/10.1007/978-3-031-96033-8_34" target="_blank" rel="noopener noreferrer">SAFE Artificial Intelligence for Financial Time Series </a></h3><p><b>Piergallini, A.</b></p><cite>Statistics for Innovation IV (SIS 2025), Springer</cite></div></article>
+      </div>
+    </div></section>
+    <section class="section wrap" id="conferences"><div class="section-head"><p class="eyebrow">05 / Academic engagement</p><h2>Conferences &amp; academic service</h2></div><div class="two-column">
+      <div class="card"><h3>Conference presentations</h3><p class="date">2026</p><p>International Fintech Research Conference (Pavia), IFCS (Milan), XAI (Fortaleza), AMASES (Rome).</p><p class="date">2025</p><p>International Fintech Research Conference (Perugia), SDS (Milan), Frontier Statistics (Pavia), SIS (Genova–Pavia), EDGE AI Milan (poster), CLADAG (Naples).</p></div>
+      <div class="card"><h3>Academic service</h3><p class="date">2025 — Present</p><h4>Thesis co-supervision · University of Pavia</h4><p>Supporting students in financial machine learning, deep learning implementations and evaluation pipelines.</p><p class="date">Sep 2025</p><h4><a href="https://sis2025.sis-statistica.it/pavia-safe-ml-satellite-meeting/" target="_blank" rel="noopener noreferrer">SAFE Machine Learning Satellite Meeting </a></h4><p>Co-organized the SIS 2025 satellite workshop and coordinated scientific sessions.</p></div>
+    </div></section>
+    <section class="section tinted" id="skills"><div class="wrap"><div class="section-head"><p class="eyebrow">06 / Toolkit</p><h2>Technical skills &amp; training</h2></div><div class="two-column"><div class="card skill-card"><h3>Technical skills</h3><h4>Programming &amp; data</h4><div class="tags"><span>Python</span><span>R / RStudio</span><span>SQL</span></div><h4>Machine learning</h4><div class="tags"><span>PyTorch</span><span>TensorFlow</span><span>PyTorch Forecasting</span></div><h4>Development &amp; econometrics</h4><div class="tags"><span>Git</span><span>VS Code</span><span>Jupyter</span><span>Gretl</span></div><h4>Data visualization &amp; BI</h4><div class="tags"><span>Power BI</span><span>Tableau</span><span>Qlik</span></div><h4>Languages</h4><p>Italian (native) · English (B2)</p></div>
+    <div class="card"><h3>Certifications &amp; courses</h3><ul class="certs"><li><a href="https://learn.nvidia.com/courses/course-detail?course_id=course-v1:DLI+C-FX-03+V3" target="_blank" rel="noopener noreferrer">Building Transformer-Based Natural Language Processing Applications</a><small>NVIDIA · Jul 2025</small></li><li><a href="https://learn.nvidia.com/courses/course-detail?course_id=course-v1:DLI+S-FX-14+V1" target="_blank" rel="noopener noreferrer">Generative AI with Diffusion Models</a><small>NVIDIA · Jul 2025</small></li><li>AIDA Summer School on AI/ML Cutting Edge Trends<small>Aristotle University of Thessaloniki · Jul 2025</small></li><li>AIDA Pre-Symposium Short Course on Deep Learning<small>Aristotle University of Thessaloniki · Jul 2025</small></li><li><a href="https://www.deeplearning.ai/short-courses/multi-ai-agent-systems-with-crewai/" target="_blank" rel="noopener noreferrer">Multi AI Agent System with CrewAI</a><small>CrewAI · Apr 2025</small></li></ul></div></div></div></section>
+    <section class="section wrap" id="contact"><div class="contact-card"><div><p class="eyebrow">07 / Contact</p><h2>Let's connect.</h2><p>Research collaborations, scientific discussions and machine learning projects.</p><p class="email"><a href="mailto:alessandro.piergallini01@universitadipavia.it">alessandro.piergallini01@universitadipavia.it</a></p></div><div class="contact-links"><a href="https://github.com/Akepjack" target="_blank" rel="noopener noreferrer">GitHub </a><a href="https://www.linkedin.com/in/alessandro-piergallini-12035b2a4/" target="_blank" rel="noopener noreferrer">LinkedIn </a><a href="https://orcid.org/0009-0000-6301-4192" target="_blank" rel="noopener noreferrer">ORCID </a></div></div></section>
+  </main>
+  <footer class="footer"><div class="wrap"><span>© <span id="year">2026</span> Alessandro Piergallini</span><a href="#home">Back to top ↑</a></div></footer>
+</body>
+</html>
