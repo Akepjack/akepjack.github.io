@@ -1,28 +1,52 @@
-# Academic CV — GitHub Pages
+# Alessandro Piergallini | Academic Website & Research Portfolio
 
-Sito statico in inglese di Alessandro Piergallini. Nessuna installazione, API, libreria o server richiesti.
+Personal academic website of Alessandro Piergallini, PhD researcher at the University of Pavia, Italy. My research focuses on explainable artificial intelligence (XAI), time series forecasting, econometrics, and financial machine learning.
 
-## Anteprima in Visual Studio Code
-1. Estrai lo ZIP in una cartella.
-2. Apri VS Code > File > Open Folder e seleziona la cartella estratta.
-3. Apri `index.html` dal file explorer di Windows con il browser. In alternativa usa l'estensione Live Server (opzionale).
+**Live website:** [akepjack.github.io](https://akepjack.github.io/)
 
-## Personalizzazione
-- `index.html`: testo, sezioni, link, pubblicazioni.
-- `style.css`: colori (variabili in alto), font e layout responsive.
-- `script.js`: menu mobile, tema chiaro/scuro, filtro pubblicazioni.
-- `assets/profile.svg`: immagine segnaposto.
-- Per sostituire la foto, copia un tuo file `profile.jpg` dentro `assets`, poi in `index.html` cambia `src="assets/profile.svg"` in `src="assets/profile.jpg"` e il testo `alt` in `Portrait of Alessandro Piergallini`. Se vuoi sostituire anche la favicon, modifica il relativo link nell'head (e il tipo MIME).
-- Se aggiungi pubblicazioni o progetti, aggiorna anche i numeri nella sezione `.stats` in `index.html`.
-- Il PDF originale, il telefono, l'indirizzo dettagliato e le email dei referenti non sono pubblicati. L'email istituzionale è mantenuta come contatto pubblico. Verifica i dati prima della pubblicazione; non caricare il PDF originale se non hai eliminato il telefono.
+## Overview
 
-## Pubblicazione gratuita su GitHub Pages
-1. Accedi a GitHub con il tuo account `Akepjack`.
-2. Crea un repository pubblico chiamato `Akepjack.github.io` (se esiste già, usa quello).
-3. Carica `index.html`, `style.css`, `script.js`, la cartella `assets`, `README.md` e `.nojekyll` nella radice del repository; non caricare lo ZIP né la cartella contenitore.
-4. Commit changes. Vai su Settings > Pages > Build and deployment > Source > Deploy from a branch. Seleziona `main` e `/(root)`, poi Save.
-5. Quando GitHub Pages ha completato il deploy, apri https://akepjack.github.io/ .
+The website presents my research interests, academic background, selected projects, scientific publications, conference presentations, and technical skills. It also features a dedicated [Animation Gallery](https://akepjack.github.io/research.html) for research visualizations.
 
-Guida ufficiale: https://docs.github.com/en/pages/quickstart
+## Features
 
-I dati e i link provengono dal CV fornito. Lo stato delle pubblicazioni è riportato come nel CV; non è stato verificato online.
+- Responsive layout for desktop and mobile devices
+- English and Italian language options
+- Light and dark themes
+- Filterable list of scientific publications
+- Research visualizations and animated plots
+- Bibliometric indicators with their source and reference date
+
+## Repository structure
+
+```text
+.
+├── index.html       # Academic profile and portfolio
+├── research.html    # Research animation gallery
+├── style.css        # Shared styling and responsive layout
+├── script.js        # Navigation, theme and publication filters
+├── language.js      # English–Italian language switch
+├── assets/          # Images and research visualizations
+└── README.md
+```
+
+## Local development
+
+Clone or download this repository and open its folder in Visual Studio Code. Open `index.html` in a browser, or use the Live Server extension for a local preview with automatic refresh.
+
+The site is built with HTML, CSS and vanilla JavaScript. No build step or external framework is required.
+
+## Maintenance and deployment
+
+Edit the relevant HTML, CSS or JavaScript files to update the website. When changing English text, update the corresponding entries in `language.js` to keep the Italian version consistent. Update bibliometric values and their reference date when new verified data becomes available.
+
+The website is hosted on GitHub Pages and deployed from the root of the `main` branch. Changes committed to that branch are published automatically.
+
+## Academic profiles
+
+- [GitHub](https://github.com/Akepjack)
+- [LinkedIn](https://www.linkedin.com/in/alessandro-piergallini-12035b2a4/)
+- [ORCID](https://orcid.org/0009-0000-6301-4192)
+- [ResearchGate](https://www.researchgate.net/profile/Alessandro-Piergallini-2)
+
+For research collaborations and academic inquiries, please refer to the contact section of the [website](https://akepjack.github.io/#contact).
